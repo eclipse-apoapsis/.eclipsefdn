@@ -201,7 +201,6 @@ orgs.newOrg('technology.apoapsis', 'eclipse-apoapsis') {
               "website-test",
               "Build Linux x64 CLI",
               "Build macOS arm64 CLI",
-              "Build macOS x64 CLI",
               "Build Windows x64 CLI",
               "Build core Docker Image",
               "Build orchestrator Docker Image",
