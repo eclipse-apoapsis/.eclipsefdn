@@ -187,7 +187,7 @@ orgs.newOrg('technology.apoapsis', 'eclipse-apoapsis') {
               "build",
               "build-health",
               "build-ui",
-              "commit-lint",
+              "cococheck",
               "completions",
               "detekt-issues",
               "eslint",
