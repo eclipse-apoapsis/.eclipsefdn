@@ -62,7 +62,7 @@ orgs.newOrg('technology.apoapsis', 'eclipse-apoapsis') {
           is_admin_enforced: true,
           required_approving_review_count: 1,
           required_status_checks+: [
-            "commit-lint",
+            "cococheck",
             "renovate-validation",
             "test-setup-osc (macos-15-intel)",
             "test-setup-osc (macos-26)",
@@ -125,7 +125,7 @@ orgs.newOrg('technology.apoapsis', 'eclipse-apoapsis') {
           is_admin_enforced: true,
           required_approving_review_count: 1,
           required_status_checks+: [
-            "commit-lint",
+            "cococheck",
             "helm-docs-validation",
             "helm-lint",
             "renovate-validation"
@@ -249,7 +249,7 @@ orgs.newOrg('technology.apoapsis', 'eclipse-apoapsis') {
           },
           required_status_checks+: {
             status_checks+: [
-              "commit-lint",
+              "cococheck",
             ],
           },
           requires_linear_history: true,
