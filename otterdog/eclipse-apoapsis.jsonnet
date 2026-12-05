@@ -250,6 +250,17 @@ orgs.newOrg('technology.apoapsis', 'eclipse-apoapsis') {
           required_status_checks+: {
             status_checks+: [
               "cococheck",
+              "detekt-issues",
+              "renovate-validation",
+              "Build Linux arm64 native binaries",
+              "Build Linux x64 native binaries",
+              "Build macOS arm64 native binaries",
+              "Build Windows x64 native binaries",
+              "Run unit tests",
+              "Smoke test Linux arm64 native binaries",
+              "Smoke test Linux x64 native binaries",
+              "Smoke test macOS arm64 native binaries",
+              "Smoke test Windows x64 native binaries"
             ],
           },
           requires_linear_history: true,
